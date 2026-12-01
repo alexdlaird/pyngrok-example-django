@@ -1,9 +1,8 @@
 #!/usr/bin/env python
 
-"""Django's command-line utility for administrative tasks."""
+# SPDX-License-Identifier: MIT
 
-__copyright__ = "Copyright (c) 2023-2024 Alex Laird"
-__license__ = "MIT"
+"""Django's command-line utility for administrative tasks."""
 
 import os
 import sys

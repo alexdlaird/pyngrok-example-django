@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+
 """
 URL configuration for pyngrokexampledjango project.
 
@@ -14,9 +16,6 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
-
-__copyright__ = "Copyright (c) 2023-2024 Alex Laird"
-__license__ = "MIT"
 
 from django.urls import re_path, include
 

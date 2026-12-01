@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+
 """
 Django settings for pyngrokexampledjango project.
 
@@ -7,9 +9,6 @@ https://docs.djangoproject.com/en/4.2/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/4.2/ref/settings/
 """
-
-__copyright__ = "Copyright (c) 2023-2024 Alex Laird"
-__license__ = "MIT"
 
 import os
 import sys

@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2023-2024 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 from django.http import JsonResponse
 from django.views.decorators.cache import never_cache
