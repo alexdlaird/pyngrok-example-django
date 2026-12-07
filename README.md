@@ -13,7 +13,7 @@ tunnel. The tunnel's public URL is printed when the server starts.
 
 ```sh
 make install
-USE_NGROK=True NGROK_AUTHTOKEN=$NGROK_AUTHTOKEN venv/bin/python manage.py runserver
+USE_NGROK=True NGROK_AUTHTOKEN=$NGROK_AUTHTOKEN .venv/bin/python manage.py runserver
 ```
 
 To run the tests, use `make test`.
